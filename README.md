@@ -1,50 +1,35 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
-  <img alt="Eyyüp Babat — Bilgisayar Programcılığı Öğrencisi" src="assets/banner-dark.svg" width="100%">
-</picture>
+<img alt="Eyyüp Babat: rastgele kod karakterlerinden oluşan ismim ve etrafında 100 dilde merhaba" src="assets/hero.svg" width="100%">
 
 <br>
 
-Merhaba, ben **Eyyüp**. Bilgisayar Programcılığı okuyorum ve kendi ihtiyaç duyduğum araçları yazarak öğreniyorum.
-Bilgisayarda yerel çalışan, hesap ya da abonelik istemeyen, sade yazılımlar geliştirmeyi seviyorum.
-Günlük işlerimi Arch Linux üzerinde yapıyorum; boş zamanlarımda açık kaynak araçları Türkçeleştiriyorum.
+Merhaba, ben **Eyyüp**. Bilgisayar Programcılığı okuyorum, vibe coding yapmayı seviyorum.
+Aklıma bir araç geldiğinde yapay zekâyla birlikte yazıyor, çalışana kadar kurcalıyor ve her projede yeni bir şey öğreniyorum.
+En çok, bilgisayarda yerel çalışan ve hesap ya da abonelik istemeyen programlar yapıyorum. Günlük sistemim Arch Linux.
 
 <br>
 
 ### Öne çıkan proje
 
-<table>
-  <tr>
-    <td width="96" align="center" valign="top">
-      <a href="https://github.com/EyyupReis/MultiTool"><img src="https://raw.githubusercontent.com/EyyupReis/MultiTool/main/assets/multitool.svg" width="64" alt="MultiTool"></a>
-    </td>
-    <td valign="top">
-      <a href="https://github.com/EyyupReis/MultiTool"><b>MultiTool</b></a>: indirme yöneticisi ve transkripsiyon aracı bir arada.<br>
-      Dosyaları 16 bağlantıya kadar bölerek indirir, duraklatılan indirmeler uygulama kapansa bile kaldığı yerden sürer.
-      Ders ve toplantı kayıtlarını <code>faster-whisper</code> ile internete göndermeden yazıya döker.
-      Tarayıcı uzantısı, tarayıcıda başlayan indirmeleri devralır.<br><br>
-      <sub>Python · FastAPI · JavaScript · Tarayıcı uzantısı</sub>
-    </td>
-  </tr>
-</table>
+<a href="https://github.com/EyyupReis/MultiTool"><img alt="MultiTool: indirme yöneticisi ve çevrimdışı transkripsiyon aracı. Python, FastAPI, JavaScript, Whisper" src="assets/multitool-kart.svg" width="100%"></a>
 
 <br>
 
 ### Kullandığım teknolojiler
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python,fastapi,js,ts,react,tailwind,php,laravel,html,css,git,linux&theme=dark">
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=python,fastapi,js,ts,react,tailwind,php,laravel,html,css,git,linux&theme=light">
-  <img alt="Python, FastAPI, JavaScript, TypeScript, React, Tailwind CSS, PHP, Laravel, HTML, CSS, Git, Linux" src="https://skillicons.dev/icons?i=python,fastapi,js,ts,react,tailwind,php,laravel,html,css,git,linux&theme=dark">
+  <source media="(prefers-color-scheme: light)" srcset="assets/teknoloji-light.svg">
+  <img alt="Python, FastAPI, JavaScript, TypeScript, React, Tailwind CSS, PHP, Laravel, HTML, CSS, Git, Arch Linux" src="assets/teknoloji-dark.svg">
 </picture>
 
-<br><br>
+<br>
 
 ### Katkılar
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/EyyupReis/EyyupReis/output/github-snake-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/EyyupReis/EyyupReis/output/github-snake.svg">
   <img alt="Katkı grafiği animasyonu" src="https://raw.githubusercontent.com/EyyupReis/EyyupReis/output/github-snake-dark.svg" width="100%">
 </picture>
+
+<br>
+
+<sub>Açılış ekranı tek bir SVG dosyası, içinde JavaScript yok. Python ile üretiliyor: <a href="kaynak">kaynak kodu</a>.</sub>
